@@ -1,0 +1,65 @@
+:root {
+  margin: 0;
+  padding: 0;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(213, 225, 239);
+}
+
+.card {
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgb(255, 255, 255);
+  border-radius: 20px;
+  max-width: 320px;
+  padding: 16px 16px 40px 16px;
+  gap: 24px;
+}
+.card--img {
+  width: 288px;
+  height: 288px;
+  border-radius: 10px;
+}
+
+.card--text{
+    display: flex;
+    max-width: 288px;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    text-align: center;
+    
+}
+
+.card--title{
+    font-family: 'Outfit';
+    font-size: 22px;
+    line-height: 120%;
+    letter-spacing: 0px;
+    color: rgb(31,49,79);
+    
+}
+
+.card--description{
+    font-family: 'Outfit';
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: .2px;
+    color:hsl(216, 15%, 48%);
+}
+
+.attribution{
+    background-color: rgb(213, 225, 239);
+}
